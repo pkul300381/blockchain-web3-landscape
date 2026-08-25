@@ -217,3 +217,15 @@ items:
     founded_year: 2016
     organization: CoinAPI
 
+
+  - id: armcp
+    name: ARMCP
+    logo: ""
+    homepage_url: https://armcp.net/
+    description: Product-based Web3 ecosystem with a public crypto information desk and a Solana-focused explorer and development interface.
+    subcategory_id: market-data
+    tags: [market-data, solana, analytics, block-explorer, web3]
+    maturity: beta
+    open_source: false
+    docs_url: https://armcp.net/whitepaper/
+    organization: ARMCP Team
